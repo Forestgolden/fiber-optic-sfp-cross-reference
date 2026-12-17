@@ -1,0 +1,49 @@
+SKU,Product_Name,Category,Form_Factor_Or_SubCategory,Wavelength_Or_Fiber,Reach_Or_Span,Connector_Or_Jacket,Reference_URL
+OC-BF-G652D,G.652.D Bare Optical Fiber,bare-optical-fiber,G.652.D Bare,,,,https://fiberandsfp.com/products/itu-t-g652d-single-mode-bare-optical-fiber
+OC-BF-G657A1,G.657.A1 Bend-Insensitive Fiber,bare-optical-fiber,G.657.A1 Bare,,,,https://fiberandsfp.com/products/itu-t-g657a1-bend-insensitive-optical-fiber
+OC-BF-G657A2,G.657.A2 / B3 Ultra-Bend Fiber,bare-optical-fiber,G.657.A2 / B3,,,,https://fiberandsfp.com/products/itu-t-g657a2-ultra-bend-insensitive-ftth-fiber
+OC-BF-G655,G.655 NZDSF Long-Haul Fiber,bare-optical-fiber,G.655 NZDSF,,,,https://fiberandsfp.com/products/itu-t-g655-nzdsf-long-haul-dwdm-fiber
+OC-BF-G654E,G.654.E Ultra-Low-Loss 400G,bare-optical-fiber,G.654.E ULL,,,,https://fiberandsfp.com/products/itu-t-g654e-ultra-low-loss-400g-optical-fiber
+OC-BF-OM4,OM3 / OM4 / OM5 Bare Fiber,bare-optical-fiber,OM3 / OM4 / OM5,,,,https://fiberandsfp.com/products/om4-om5-laser-optimized-multimode-bare-fiber
+OC-CBL-ADSS,ADSS Aerial Cable (12F–288F),outdoor-fiber-cables,ADSS Aerial,,,,https://fiberandsfp.com/products/adss-all-dielectric-self-supporting-aerial-cable
+OC-CBL-OPGW,OPGW Power Grid Cable (12F–144F),outdoor-fiber-cables,OPGW Utility,,,,https://fiberandsfp.com/products/opgw-optical-ground-wire-power-cable
+OC-CBL-GYTA,GYTA Outdoor Duct Cable (G.652D),outdoor-fiber-cables,GYTA Duct/Aerial,,,,https://fiberandsfp.com/products/gyta-armored-outdoor-duct-fiber-cable
+OC-CBL-GYTS,GYTS Steel-Armored Cable,outdoor-fiber-cables,GYTS Steel-Armored,,,,https://fiberandsfp.com/products/gyts-corrugated-steel-armored-outdoor-cable
+OC-CBL-GYTA53,GYTA53 Direct-Buried Cable,outdoor-fiber-cables,GYTA53 Direct-Buried,,,,https://fiberandsfp.com/products/gyta53-direct-buried-double-jacket-armored-cable
+OC-CBL-GYXTW,GYXTW Uni-Tube Cable (2F–24F),outdoor-fiber-cables,GYXTW Uni-Tube,,,,https://fiberandsfp.com/products/gyxtw-central-loose-tube-armored-cable
+OC-CBL-GYTC8S,GYTC8S Figure-8 Aerial Cable,outdoor-fiber-cables,GYTC8S Figure-8,,,,https://fiberandsfp.com/products/gytc8s-figure-8-self-supporting-aerial-cable
+OC-CBL-ASU,ASU Mini-ADSS (80m/120m),outdoor-fiber-cables,ASU Mini-ADSS,,,,https://fiberandsfp.com/products/asu-mini-adss-self-supporting-isp-cable
+OC-CBL-MICRO,Air-Blown Micro Cable (24F–288F),outdoor-fiber-cables,Air-Blown Micro,,,,https://fiberandsfp.com/products/gcyfxty-air-blown-micro-duct-fiber-cable
+OC-FTTH-GJXH,GJXH Flat FTTH Drop (1F–4F),ftth-drop-cables,GJXH Flat Drop,,,,https://fiberandsfp.com/products/gjxh-indoor-flat-ftth-drop-cable
+OC-FTTH-GJYXCH,GJYXCH Aerial FTTH Drop,ftth-drop-cables,GJYXCH Aerial Drop,,,,https://fiberandsfp.com/products/gjyxch-self-supporting-aerial-ftth-drop-cable
+OC-FTTH-GJFJV,GJFJV Indoor Riser (4F–48F),ftth-drop-cables,GJFJV Indoor Riser,,,,https://fiberandsfp.com/products/gjfjv-tight-buffered-indoor-distribution-cable
+OC-GPON-OLT-CPLUS,GPON OLT SFP Class C+ / C++,optical-transceivers,GPON OLT SFP,,,,https://fiberandsfp.com/products/gpon-olt-sfp-class-c-plus-20km-sc
+OC-XGSPON-OLT-N2,10G XGS-PON OLT SFP+ (N2),optical-transceivers,XGS-PON SFP+,,,,https://fiberandsfp.com/products/10g-xgs-pon-olt-sfp-plus-n2-20km-sc
+OC-SFP-1G-SX,1G SFP SX 850nm 550m,optical-transceivers,SFP,,,,https://fiberandsfp.com/products/1000base-sx-sfp-850nm-550m-dom
+OC-SFP-1G-LX,1G SFP LX/LH 1310nm 10km,optical-transceivers,SFP,,,,https://fiberandsfp.com/products/1000base-lx-lh-sfp-1310nm-10km-dom
+OC-SFP-1G-T,1G Copper SFP RJ-45 100m,optical-transceivers,SFP,,,,https://fiberandsfp.com/products/1000base-t-copper-sfp-rj45-100m
+OC-SFP-1G-LX-IND,Industrial 1G SFP -40~85°C 20km,optical-transceivers,SFP,,,,https://fiberandsfp.com/products/industrial-1000base-lx-sfp-20km-rugged
+OC-SFP10G-SR,10G SFP+ SR 850nm 300m,optical-transceivers,SFP+,,,,https://fiberandsfp.com/products/10gbase-sr-sfp-plus-850nm-300m-dom
+OC-SFP10G-LR,10G SFP+ LR 1310nm 10km,optical-transceivers,SFP+,,,,https://fiberandsfp.com/products/10gbase-lr-sfp-plus-1310nm-10km-dom
+OC-SFP10G-ER,10G SFP+ ER 1550nm 40km,optical-transceivers,SFP+,,,,https://fiberandsfp.com/products/10gbase-er-sfp-plus-1550nm-40km-dom
+OC-SFP10G-ZR,10G SFP+ ZR 1550nm 80km,optical-transceivers,SFP+,,,,https://fiberandsfp.com/products/10gbase-zr-sfp-plus-1550nm-80km-dom
+OC-SFP10G-T-80,10G Copper SFP+ RJ-45 80m,optical-transceivers,SFP+,,,,https://fiberandsfp.com/products/10gbase-t-sfp-plus-copper-rj45-80m
+OC-SFP28-25G-SR,25G SFP28 SR 850nm 100m,optical-transceivers,SFP28,,,,https://fiberandsfp.com/products/25gbase-sr-sfp28-850nm-100m-dom
+OC-SFP28-25G-LR-I,25G SFP28 LR 10km Industrial,optical-transceivers,SFP28,,,,https://fiberandsfp.com/products/25gbase-lr-sfp28-1310nm-10km-industrial
+OC-SFP10G-BX20,10G BiDi SFP+ 1270/1330nm 20km,wdm-bidi,SFP+,,,,https://fiberandsfp.com/products/10gbase-bx-bidi-sfp-plus-1270-1330nm-20km
+OC-SFP10G-CWDM40,10G CWDM SFP+ 18-Ch 40km,wdm-bidi,SFP+,,,,https://fiberandsfp.com/products/10gbase-cwdm-sfp-plus-1270-1610nm-40km
+OC-SFP10G-DWDM80,10G DWDM SFP+ C-Band 80km,wdm-bidi,SFP+,,,,https://fiberandsfp.com/products/10gbase-dwdm-sfp-plus-100ghz-c-band-80km
+OC-QSFP40G-SR4,40G QSFP+ SR4 MPO 150m,high-speed-qsfp,QSFP+,,,,https://fiberandsfp.com/products/40gbase-sr4-qsfp-plus-850nm-150m-mpo
+OC-QSFP28-100G-SR4,100G QSFP28 SR4 MPO 100m,high-speed-qsfp,QSFP28,,,,https://fiberandsfp.com/products/100gbase-sr4-qsfp28-850nm-100m-mpo
+OC-QSFP28-100G-LR4,100G QSFP28 LR4 LC 10km,high-speed-qsfp,QSFP28,,,,https://fiberandsfp.com/products/100gbase-lr4-qsfp28-1310nm-10km-lc
+OC-QSFP28-100G-CWDM4,100G QSFP28 CWDM4 2km,high-speed-qsfp,QSFP28,,,,https://fiberandsfp.com/products/100gbase-cwdm4-qsfp28-2km-lc-smf
+OC-QSFPDD-400G-DR4,400G QSFP-DD DR4 500m,high-speed-qsfp,QSFP-DD,,,,https://fiberandsfp.com/products/400gbase-dr4-qsfp-dd-1310nm-500m-mpo
+OC-OSFP-800G-2DR4,800G OSFP 2x400G DR4 AI,high-speed-qsfp,OSFP,,,,https://fiberandsfp.com/products/800g-osfp-2x400g-dr4-finned-500m-ai
+OC-PC-OS2-LCLC,OS2 SMF LC-LC Duplex Patch,fiber-patch-cables,LC-LC Duplex,,,,https://fiberandsfp.com/products/os2-single-mode-lc-lc-duplex-fiber-patch-cable
+OC-PC-OM4-LCLC,OM4 MMF LC-LC Duplex Patch,fiber-patch-cables,LC-LC Duplex,,,,https://fiberandsfp.com/products/om4-multimode-lc-lc-duplex-fiber-patch-cable
+OC-PC-ARM-OS2,Armored OS2 LC-LC Patch,fiber-patch-cables,Armored LC-LC,,,,https://fiberandsfp.com/products/armored-os2-single-mode-lc-lc-fiber-patch-cable
+OC-MPO12-OM4-TRK,MPO-12 Elite OM4 Trunk,fiber-patch-cables,MPO-12 Trunk,,,,https://fiberandsfp.com/products/mpo-12-mtp-elite-om4-trunk-cable
+OC-MPO24-12LC-BO,MPO to LC Breakout Harness,fiber-patch-cables,MPO-LC Breakout,,,,https://fiberandsfp.com/products/mpo-24-to-12x-lc-duplex-breakout-cable
+OC-DAC-10G-SFP,10G SFP+ Passive DAC,dac-aoc-cables,SFP+ DAC,,,,https://fiberandsfp.com/products/10g-sfp-plus-passive-dac-twinax-cable
+OC-DAC-100G-Q28,100G QSFP28 Passive DAC,dac-aoc-cables,QSFP28 DAC,,,,https://fiberandsfp.com/products/100g-qsfp28-passive-dac-copper-cable
+OC-AOC-100G-Q28,100G QSFP28 AOC (1m–30m),dac-aoc-cables,QSFP28 AOC,,,,https://fiberandsfp.com/products/100g-qsfp28-active-optical-cable-aoc
