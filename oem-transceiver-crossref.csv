@@ -1,0 +1,132 @@
+OEM_Vendor,OEM_Part_Number,Factory_SKU,Form_Factor,Data_Rate,Wavelength_or_Media,Max_Reach,Connector,Replacement_URL
+Cisco,GLC-SX-MMD,FSFP-SFP-1G-SX-CS,SFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m over OM2 / 1km over OM4,Duplex LC,https://fiberandsfp.com/replace/cisco-glc-sx-mmd
+Cisco,GLC-LH-SMD,FSFP-SFP-1G-LX-CS,SFP (1G),1.25 Gbps,1310nm FP/DFB (SMF / MMF),10km over OS2 G.652.D / 550m MMF,Duplex LC,https://fiberandsfp.com/replace/cisco-glc-lh-smd
+Cisco,GLC-TE,FSFP-SFP-1G-T-CS,SFP Copper (1G),10/100/1000 Mbps,Copper RJ45 (Cat5e/Cat6),100m over Cat5e/Cat6,RJ45,https://fiberandsfp.com/replace/cisco-glc-te
+Cisco,GLC-BX-U,FSFP-SFP-1G-BXU-CS,SFP BiDi (1G),1.25 Gbps,Tx 1310nm / Rx 1490nm (Single-Strand SMF),10km / 20km over Single Fiber G.652.D,Simplex LC,https://fiberandsfp.com/replace/cisco-glc-bx-u
+Cisco,GLC-BX-D,FSFP-SFP-1G-BXD-CS,SFP BiDi (1G),1.25 Gbps,Tx 1490nm / Rx 1310nm (Single-Strand SMF),10km / 20km over Single Fiber G.652.D,Simplex LC,https://fiberandsfp.com/replace/cisco-glc-bx-d
+Cisco,SFP-10G-SR,FSFP-SFPP-10G-SR-CS,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m over OM3 / 400m over OM4,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-sr
+Cisco,SFP-10G-SR-S,FSFP-SFPP-10G-SRS-CS,SFP+ (10G S-Class),10.3125 Gbps,850nm VCSEL (MMF),300m over OM3 / 400m over OM4,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-sr-s
+Cisco,SFP-10G-LR,FSFP-SFPP-10G-LR-CS,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-lr
+Cisco,SFP-10G-LR-S,FSFP-SFPP-10G-LRS-CS,SFP+ (10G S-Class),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-lr-s
+Cisco,SFP-10G-ER,FSFP-SFPP-10G-ER-CS,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-er
+Cisco,SFP-10G-ZR,FSFP-SFPP-10G-ZR-CS,SFP+ (10G),10.3125 Gbps,1550nm Cooled EML + APD Rx,80km over G.652.D / G.654.E,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-zr
+Cisco,SFP-10G-T-X,FSFP-SFPP-10G-T80-CS,SFP+ Copper (10G),1G / 2.5G / 5G / 10G,Copper RJ45 (Cat6a / Cat7),30m / 80m over Cat6a,RJ45,https://fiberandsfp.com/replace/cisco-sfp-10g-t-x
+Cisco,SFP-10G-BXD-I,FSFP-SFPP-10G-BXD20-CS,SFP+ BiDi (10G Industrial),10.3125 Gbps,Tx 1330nm / Rx 1270nm (Single SMF),10km / 20km over Single Fiber G.652.D,Simplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-bxd-i
+Cisco,SFP-10G-BXU-I,FSFP-SFPP-10G-BXU20-CS,SFP+ BiDi (10G Industrial),10.3125 Gbps,Tx 1270nm / Rx 1330nm (Single SMF),10km / 20km over Single Fiber G.652.D,Simplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-bxu-i
+Cisco,SFP-25G-SR-S,FSFP-SFP28-25G-SR-CS,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m over OM3 / 100m over OM4,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-25g-sr-s
+Cisco,SFP-25G-LR-S,FSFP-SFP28-25G-LR-CS,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-25g-lr-s
+Cisco,QSFP-100G-SR4-S,FSFP-QSFP28-100G-SR4-CS,QSFP28 (100G),103.125 Gbps (4x25G),850nm VCSEL (MMF),70m over OM3 / 100m over OM4,MPO-12 / MTP UPC,https://fiberandsfp.com/replace/cisco-qsfp-100g-sr4-s
+Cisco,QSFP-100G-LR4-S,FSFP-QSFP28-100G-LR4-CS,QSFP28 (100G),103.125 Gbps (4x25G LAN-WDM),1295 / 1300 / 1304 / 1309nm (SMF),10km over OS2 G.652.D,Duplex LC,https://fiberandsfp.com/replace/cisco-qsfp-100g-lr4-s
+Cisco,QDD-400G-DR4-S,FSFP-QDD-400G-DR4-CS,QSFP-DD (400G),425 Gbps (4x100G PAM4),1310nm Parallel SMF,500m over OS2 SMF,MPO-12 APC,https://fiberandsfp.com/replace/cisco-qdd-400g-dr4-s
+Arista,SFP-1G-SX,FSFP-SFP-1G-SX-AR,SFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m over OM2/OM3/OM4,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-1g-sx
+Arista,SFP-1G-LX,FSFP-SFP-1G-LX-AR,SFP (1G),1.25 Gbps,1310nm FP (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-1g-lx
+Arista,SFP-10G-SR,FSFP-SFPP-10G-SR-AR,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m over OM3 / 400m over OM4,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-10g-sr
+Arista,SFP-10G-LR,FSFP-SFPP-10G-LR-AR,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-10g-lr
+Arista,SFP-10G-ER,FSFP-SFPP-10G-ER-AR,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-10g-er
+Arista,SFP-25G-SR,FSFP-SFP28-25G-SR-AR,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-25g-sr
+Arista,SFP-25G-LR,FSFP-SFP28-25G-LR-AR,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-25g-lr
+Arista,QSFP-100G-SR4,FSFP-QSFP28-100G-SR4-AR,QSFP28 (100G),103.125 Gbps (4x25G),850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/arista-qsfp-100g-sr4
+Arista,QSFP-100G-CWDM4,FSFP-QSFP28-100G-CWDM4-AR,QSFP28 (100G),103.125 Gbps,1271 / 1291 / 1311 / 1331nm (SMF),2km over OS2 SMF,Duplex LC,https://fiberandsfp.com/replace/arista-qsfp-100g-cwdm4
+Arista,OSFP-800G-2DR4,FSFP-OSFP-800G-2DR4-AR,OSFP Finned-Top (800G),850 Gbps (8x100G PAM4),1310nm Dual-MPO SMF,500m over OS2 SMF,Dual MPO-12 APC,https://fiberandsfp.com/replace/arista-osfp-800g-2dr4
+Juniper,EX-SFP-1GE-SX,FSFP-SFP-1G-SX-JN,SFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m over OM2/OM3/OM4,Duplex LC,https://fiberandsfp.com/replace/juniper-ex-sfp-1ge-sx
+Juniper,EX-SFP-1GE-LX,FSFP-SFP-1G-LX-JN,SFP (1G),1.25 Gbps,1310nm FP (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/juniper-ex-sfp-1ge-lx
+Juniper,EX-SFP-10GE-SR,FSFP-SFPP-10G-SR-JN,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m over OM3 / 400m OM4,Duplex LC,https://fiberandsfp.com/replace/juniper-ex-sfp-10ge-sr
+Juniper,EX-SFP-10GE-LR,FSFP-SFPP-10G-LR-JN,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/juniper-ex-sfp-10ge-lr
+Juniper,SFPP-10GE-ER,FSFP-SFPP-10G-ER-JN,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/juniper-sfpp-10ge-er
+Juniper,JNP-SFP-25G-SR,FSFP-SFP28-25G-SR-JN,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/juniper-jnp-sfp-25g-sr
+Juniper,JNP-SFP-25G-LR,FSFP-SFP28-25G-LR-JN,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/juniper-jnp-sfp-25g-lr
+Juniper,JNP-QSFP-100G-SR4,FSFP-QSFP28-100G-SR4-JN,QSFP28 (100G),103.125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/juniper-jnp-qsfp-100g-sr4
+Juniper,JNP-QSFP-100G-LR4,FSFP-QSFP28-100G-LR4-JN,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/juniper-jnp-qsfp-100g-lr4
+Juniper,QDD-400G-DR4,FSFP-QDD-400G-DR4-JN,QSFP-DD (400G),425 Gbps (4x100G PAM4),1310nm Parallel SMF,500m over OS2 SMF,MPO-12 APC,https://fiberandsfp.com/replace/juniper-qdd-400g-dr4
+Huawei,eSFP-GE-SX-MM850,FSFP-SFP-1G-SX-HW,eSFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m over OM2/OM3/OM4,Duplex LC,https://fiberandsfp.com/replace/huawei-esfp-ge-sx-mm850
+Huawei,eSFP-GE-LX-SM1310,FSFP-SFP-1G-LX-HW,eSFP (1G),1.25 Gbps,1310nm FP (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/huawei-esfp-ge-lx-sm1310
+Huawei,OMXD30000,FSFP-SFPP-10G-SR-HW,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m over OM3 / 400m OM4,Duplex LC,https://fiberandsfp.com/replace/huawei-omxd30000
+Huawei,OSX010000,FSFP-SFPP-10G-LR-HW,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/huawei-osx010000
+Huawei,OSX040N01,FSFP-SFPP-10G-ER-HW,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/huawei-osx040n01
+Huawei,SFP-25G-SR,FSFP-SFP28-25G-SR-HW,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/huawei-sfp-25g-sr
+Huawei,SFP-25G-LR,FSFP-SFP28-25G-LR-HW,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/huawei-sfp-25g-lr
+Huawei,QSFP-100G-SR4,FSFP-QSFP28-100G-SR4-HW,QSFP28 (100G),103.125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/huawei-qsfp-100g-sr4
+Huawei,QSFP-100G-LR4,FSFP-QSFP28-100G-LR4-HW,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/huawei-qsfp-100g-lr4
+Huawei,GPON OLT Class C+ (MA5600T / MA5800),FSFP-GPON-CPLUS-HW,SFP SC/UPC (GPON OLT),2.488G Down / 1.244G Up,Tx 1490nm / Rx 1310nm Burst,20km (32 dB Budget · 1:64 / 1:128 Split),Simplex SC/UPC,https://fiberandsfp.com/replace/huawei-ma5600t-gpon-c-plus
+Huawei,GPON OLT Class C++ (MA5800 High-Power),FSFP-GPON-CPP-HW,SFP SC/UPC (GPON OLT C++),2.488G Down / 1.244G Up,Tx 1490nm / Rx 1310nm Burst,20km+ (35 dB Budget · 1:128 Split),Simplex SC/UPC,https://fiberandsfp.com/replace/huawei-ma5800-gpon-c-plus-plus
+Huawei,10G XGS-PON OLT N2 (MA5800 CGHF),FSFP-XGSPON-N2-HW,SFP+ SC/UPC (10G XGS-PON),9.953G Symmetrical,Tx 1577nm / Rx 1270nm (+ Combo Option),20km (31 dB Class N2 Budget),Simplex SC/UPC,https://fiberandsfp.com/replace/huawei-ma5800-xgspon-n2
+ZTE,ZXA10 GPON OLT Class C+ (GTGH / GFGH),FSFP-GPON-CPLUS-ZT,SFP SC/UPC (GPON OLT),2.488G Down / 1.244G Up,Tx 1490nm / Rx 1310nm Burst,20km (32 dB Budget),Simplex SC/UPC,https://fiberandsfp.com/replace/zte-zxa10-gpon-c-plus
+ZTE,ZXA10 GPON OLT Class C++ (C300 / C600),FSFP-GPON-CPP-ZT,SFP SC/UPC (GPON OLT C++),2.488G Down / 1.244G Up,Tx 1490nm / Rx 1310nm Burst,20km+ (35 dB Budget · 1:128 Split),Simplex SC/UPC,https://fiberandsfp.com/replace/zte-zxa10-gpon-c-plus-plus
+ZTE,ZXA10 10G XGS-PON OLT N2 (C600 GFCH),FSFP-XGSPON-N2-ZT,SFP+ SC/UPC (10G XGS-PON),9.953G Symmetrical,Tx 1577nm / Rx 1270nm,20km (31 dB N2 Budget),Simplex SC/UPC,https://fiberandsfp.com/replace/zte-zxa10-xgspon-n2
+ZTE,MTRS-01X13-G (10GBASE-LR),FSFP-SFPP-10G-LR-ZT,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/zte-mtrs-01x13-g
+ZTE,MTRS-02X13-G (10GBASE-ER 40km),FSFP-SFPP-10G-ER-ZT,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/zte-mtrs-02x13-g
+ZTE,QSFP28-100G-LR4 (ZXR10 / C600),FSFP-QSFP28-100G-LR4-ZT,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/zte-qsfp28-100g-lr4
+Dell EMC,407-BBOF (SFP-1G-SX),FSFP-SFP-1G-SX-DL,SFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m over OM2/OM3/OM4,Duplex LC,https://fiberandsfp.com/replace/dell-407-bbof
+Dell EMC,407-BBOS (SFP-1G-LX),FSFP-SFP-1G-LX-DL,SFP (1G),1.25 Gbps,1310nm FP (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/dell-407-bbos
+Dell EMC,407-BBOU (SFP-10G-SR),FSFP-SFPP-10G-SR-DL,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m OM3 / 400m OM4,Duplex LC,https://fiberandsfp.com/replace/dell-407-bbou
+Dell EMC,407-BBOP (SFP-10G-LR),FSFP-SFPP-10G-LR-DL,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/dell-407-bbop
+Dell EMC,407-BBWV (SFP28-25G-SR),FSFP-SFP28-25G-SR-DL,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/dell-407-bbwv
+Dell EMC,407-BCHX (QSFP28-100G-SR4),FSFP-QSFP28-100G-SR4-DL,QSFP28 (100G),103.125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/dell-407-bchx
+Dell EMC,407-BCHY (QSFP28-100G-LR4),FSFP-QSFP28-100G-LR4-DL,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/dell-407-bchy
+Dell EMC,470-ABNC (10G SFP+ Passive DAC),FSFP-DAC-10G-DL,SFP+ Passive Twinax DAC,10.3125 Gbps,30AWG / 24AWG Copper Twinax,1m / 2m / 3m / 5m Custom Lengths,SFP+ to SFP+,https://fiberandsfp.com/replace/dell-470-abnc
+HPE / Aruba,J4858D (1G SX SFP),FSFP-SFP-1G-SX-ARUBA,SFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m over OM2/OM3/OM4,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-j4858d
+HPE / Aruba,J4859D (1G LX SFP),FSFP-SFP-1G-LX-ARUBA,SFP (1G),1.25 Gbps,1310nm FP (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-j4859d
+HPE / Aruba,J9150D (10G SR SFP+),FSFP-SFPP-10G-SR-ARUBA,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m OM3 / 400m OM4,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-j9150d
+HPE / Aruba,J9151E (10G LR SFP+),FSFP-SFPP-10G-LR-ARUBA,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-j9151e
+HPE / Aruba,J9153D (10G ER 40km SFP+),FSFP-SFPP-10G-ER-ARUBA,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-j9153d
+HPE / Aruba,JL484A (25G SR SFP28),FSFP-SFP28-25G-SR-ARUBA,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-jl484a
+HPE / Aruba,JH231A / JL309A (100G SR4 QSFP28),FSFP-QSFP28-100G-SR4-ARUBA,QSFP28 (100G),103.125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/hpe-aruba-jh231a
+HPE / Aruba,JL310A / JH232A (100G LR4 QSFP28),FSFP-QSFP28-100G-LR4-ARUBA,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-jl310a
+NVIDIA / Mellanox,MMA2P00-AS (25G SR SFP28),FSFP-SFP28-25G-SR-NV,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/nvidia-mma2p00-as
+NVIDIA / Mellanox,MMA2L20-AR (25G LR 10km SFP28),FSFP-SFP28-25G-LR-NV,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/nvidia-mma2l20-ar
+NVIDIA / Mellanox,MMA1B00-C100D (100G SR4 QSFP28),FSFP-QSFP28-100G-SR4-NV,QSFP28 (100G),103.125 Gbps (Eth / EDR IB),850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/nvidia-mma1b00-c100d
+NVIDIA / Mellanox,MMS1C10-CM (100G CWDM4 QSFP28),FSFP-QSFP28-100G-CWDM4-NV,QSFP28 (100G),103.125 Gbps,1271–1331nm CWDM4 (SMF),2km over OS2 SMF,Duplex LC,https://fiberandsfp.com/replace/nvidia-mms1c10-cm
+NVIDIA / Mellanox,MMS1V70-CM (400G DR4 QSFP-DD),FSFP-QDD-400G-DR4-NV,QSFP-DD (400G),425 Gbps (4x100G PAM4),1310nm Parallel SMF,500m over OS2 SMF,MPO-12 APC,https://fiberandsfp.com/replace/nvidia-mms1v70-cm
+NVIDIA / Mellanox,MMS4X00-NS (800G OSFP 2x400G-DR4),FSFP-OSFP-800G-2DR4-NV,OSFP Finned-Top (800G NDR),850 Gbps (InfiniBand NDR / 800GbE),1310nm Dual-MPO SMF,500m over OS2 SMF,Dual MPO-12 APC,https://fiberandsfp.com/replace/nvidia-mms4x00-ns
+NVIDIA / Mellanox,MCP1600-C002E30N (100G QSFP28 DAC),FSFP-DAC-100G-NV,QSFP28 Passive Copper DAC,100 Gbps (Eth / EDR IB),30AWG / 26AWG Twinax,0.5m / 1m / 2m / 3m,QSFP28 to QSFP28,https://fiberandsfp.com/replace/nvidia-mcp1600-c002
+NVIDIA / Mellanox,MFA1A00-C010 (100G QSFP28 AOC),FSFP-AOC-100G-NV,QSFP28 Active Optical Cable,100 Gbps (Eth / EDR IB),850nm OM3/OM4 Fiber,1m to 100m Custom Lengths,Integrated QSFP28-QSFP28,https://fiberandsfp.com/replace/nvidia-mfa1a00-c010
+MikroTik,S-85DLC05D (1.25G SX SFP),FSFP-SFP-1G-SX-MT,SFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m over OM2/OM3/OM4,Duplex LC,https://fiberandsfp.com/replace/mikrotik-s-85dlc05d
+MikroTik,S-31DLC20D (1.25G 20km SMF SFP),FSFP-SFP-1G-LX20-MT,SFP (1G Industrial),1.25 Gbps,1310nm FP/DFB (SMF OS2),20km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/mikrotik-s-31dlc20d
+MikroTik,S+85DLC03D (10G SR SFP+),FSFP-SFPP-10G-SR-MT,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m over OM3 / 400m OM4,Duplex LC,https://fiberandsfp.com/replace/mikrotik-s-plus-85dlc03d
+MikroTik,S+31DLC10D (10G LR 10km SFP+),FSFP-SFPP-10G-LR-MT,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/mikrotik-s-plus-31dlc10d
+MikroTik,S+RJ10 (10G Copper RJ45 SFP+),FSFP-SFPP-10G-T80-MT,SFP+ Copper (10G),100M / 1G / 2.5G / 5G / 10G,Copper RJ45 (Cat6a / Cat7),80m over Cat6a (Low-Power Broadcom),RJ45,https://fiberandsfp.com/replace/mikrotik-s-plus-rj10
+MikroTik,XS+2733LC15D (10G/25G BiDi Pair),FSFP-SFPP-10G-BIDI20-MT,SFP+ / SFP28 BiDi,10G / 25G,1270nm / 1330nm Single-Strand SMF,15km / 20km over Single Fiber G.652.D,Simplex LC,https://fiberandsfp.com/replace/mikrotik-xs-plus-2733lc15d
+Fortinet,FN-TRAN-SX,FSFP-SFP-1G-SX-FT,SFP (1G),1.25 Gbps,850nm VCSEL (MMF),550m OM2/OM3/OM4,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-sx
+Fortinet,FN-TRAN-LX,FSFP-SFP-1G-LX-FT,SFP (1G),1.25 Gbps,1310nm FP (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-lx
+Fortinet,FN-TRAN-SFP+SR,FSFP-SFPP-10G-SR-FT,SFP+ (10G),10.3125 Gbps,850nm VCSEL (MMF),300m OM3 / 400m OM4,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-sfp-plus-sr
+Fortinet,FN-TRAN-SFP+LR,FSFP-SFPP-10G-LR-FT,SFP+ (10G),10.3125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-sfp-plus-lr
+Fortinet,FN-TRAN-SFP28-SR,FSFP-SFP28-25G-SR-FT,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-sfp28-sr
+Fortinet,FN-TRAN-QSFP28-SR,FSFP-QSFP28-100G-SR4-FT,QSFP28 (100G),103.125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/fortinet-fn-tran-qsfp28-sr
+Cisco,QSFP-40G-SR4,FSFP-QSFPP-40G-SR4-CS,QSFP+ (40G),41.25 Gbps (4x10G),850nm VCSEL (MMF),100m OM3 / 150m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/cisco-qsfp-40g-sr4
+Cisco,QSFP-100G-CWDM4-S,FSFP-QSFP28-100G-CWDM4-CS,QSFP28 (100G),103.125 Gbps,1271–1331nm CWDM4 (SMF),2km over OS2 SMF,Duplex LC,https://fiberandsfp.com/replace/cisco-qsfp-100g-cwdm4-s
+Cisco,SFP-H10GB-CU3M (10G DAC),FSFP-DAC-10G-3M-CS,SFP+ Passive Twinax DAC,10.3125 Gbps,30AWG / 24AWG Copper,1m / 2m / 3m / 5m,SFP+ to SFP+,https://fiberandsfp.com/replace/cisco-sfp-h10gb-cu3m
+Cisco,QSFP-100G-CU2M (100G DAC),FSFP-DAC-100G-2M-CS,QSFP28 Passive DAC,103.125 Gbps,26AWG / 30AWG Twinax,0.5m / 1m / 2m / 3m,QSFP28 to QSFP28,https://fiberandsfp.com/replace/cisco-qsfp-100g-cu2m
+Cisco,QSFP-100G-AOC10M (100G AOC),FSFP-AOC-100G-10M-CS,QSFP28 Active Optical Cable,103.125 Gbps,850nm OM3/OM4 Fiber,1m to 100m (10m Standard),QSFP28 to QSFP28,https://fiberandsfp.com/replace/cisco-qsfp-100g-aoc10m
+Cisco,DWDM-SFP10G-C (80km C-Band),FSFP-SFPP-10G-DWDM80-CS,SFP+ DWDM (10G),10.3125 Gbps / OTU2,ITU 100GHz C-Band (Ch17–Ch61),80km over G.652.D / G.655,Duplex LC,https://fiberandsfp.com/replace/cisco-dwdm-sfp10g-c
+Cisco,CWDM-SFP10G-1470–1610 (40km),FSFP-SFPP-10G-CWDM40-CS,SFP+ CWDM (10G),10.3125 Gbps,18 ITU CWDM Channels (1270–1610nm),40km / 80km over G.652.D,Duplex LC,https://fiberandsfp.com/replace/cisco-cwdm-sfp10g-1470-1610
+Arista,QSFP-100G-LR4,FSFP-QSFP28-100G-LR4-AR,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/arista-qsfp-100g-lr4
+Arista,QDD-400G-DR4,FSFP-QDD-400G-DR4-AR,QSFP-DD (400G),425 Gbps (4x100G PAM4),1310nm Parallel SMF,500m over OS2 SMF,MPO-12 APC,https://fiberandsfp.com/replace/arista-qdd-400g-dr4
+Juniper,SFPP-10GE-ZR,FSFP-SFPP-10G-ZR-JN,SFP+ (10G),10.3125 Gbps,1550nm Cooled EML + APD Rx,80km over G.652.D / G.654.E,Duplex LC,https://fiberandsfp.com/replace/juniper-sfpp-10ge-zr
+Juniper,JNP-QSFP-100G-CWDM4,FSFP-QSFP28-100G-CWDM4-JN,QSFP28 (100G),103.125 Gbps,1271–1331nm CWDM4 (SMF),2km over OS2 SMF,Duplex LC,https://fiberandsfp.com/replace/juniper-jnp-qsfp-100g-cwdm4
+Huawei,OSX080N01 (10G ZR 80km),FSFP-SFPP-10G-ZR-HW,SFP+ (10G),10.3125 Gbps,1550nm Cooled EML + APD,80km over G.652.D / G.654.E,Duplex LC,https://fiberandsfp.com/replace/huawei-osx080n01
+Huawei,SFP-10G-BXU / BXD (1270/1330nm 20km),FSFP-SFPP-10G-BIDI20-HW,SFP+ BiDi (10G),10.3125 Gbps,1270nm / 1330nm Single-Strand SMF,10km / 20km / 40km over Single SMF,Simplex LC,https://fiberandsfp.com/replace/huawei-sfp-10g-bidi-20km
+Dell EMC,407-BBOZ (40G SR4 QSFP+),FSFP-QSFPP-40G-SR4-DL,QSFP+ (40G),41.25 Gbps,850nm VCSEL (MMF),100m OM3 / 150m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/dell-qsfp-40g-sr4
+MikroTik,XQ+31LC02D / 100G-LR4 (CCR2216),FSFP-QSFP28-100G-LR4-MT,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/mikrotik-qsfp28-100g-lr4
+MikroTik,XS+85LC01D (25G SR SFP28),FSFP-SFP28-25G-SR-MT,SFP28 (25G),25.78125 Gbps,850nm VCSEL (MMF),70m OM3 / 100m OM4,Duplex LC,https://fiberandsfp.com/replace/mikrotik-25g-sr-sfp28
+Cisco,SFP-10G-LRM,FSFP-SFPP-10G-LRM-CS,SFP+ (10G LRM),10.3125 Gbps,1310nm FP (MMF / SMF),220m over OM1/OM2/OM3 MMF · 300m SMF,Duplex LC,https://fiberandsfp.com/replace/cisco-sfp-10g-lrm
+Cisco,GLC-EX-SMD,FSFP-SFP-1G-EX40-CS,SFP (1G Extended Reach),1.25 Gbps,1310nm DFB (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/cisco-glc-ex-smd
+Cisco,QSFP-100G-FR-S,FSFP-QSFP28-100G-FR1-CS,QSFP28 (100G Single-Lambda),106.25 Gbps (1x100G PAM4),1310nm Single-Lambda (SMF OS2),2km over OS2 G.652.D,Duplex LC,https://fiberandsfp.com/replace/cisco-qsfp-100g-fr-s
+HPE / Aruba,J8177D (1G RJ45 Copper SFP),FSFP-SFP-1G-T-ARUBA,SFP Copper (1G),1000 Mbps (1000BASE-T),Copper RJ45 (Cat5e / Cat6),100m over Cat5e / Cat6,RJ45,https://fiberandsfp.com/replace/hpe-aruba-j8177d
+HPE / Aruba,J9152D (10G LRM 220m SFP+),FSFP-SFPP-10G-LRM-ARUBA,SFP+ (10G LRM),10.3125 Gbps,1310nm FP (MMF / SMF),220m over OM1/OM2/OM3 MMF,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-j9152d
+HPE / Aruba,JL485A (25G LR 10km SFP28),FSFP-SFP28-25G-LR-ARUBA,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/hpe-aruba-jl485a
+HPE / Aruba,R0M46A / J9150-T (10GBASE-T Copper SFP+),FSFP-SFPP-10G-T80-ARUBA,SFP+ Copper (10G),1G / 2.5G / 5G / 10G,Copper RJ45 (Cat6a / Cat7),30m / 80m over Cat6a,RJ45,https://fiberandsfp.com/replace/hpe-aruba-r0m46a
+Arista,SFP-10G-ZR,FSFP-SFPP-10G-ZR-AR,SFP+ (10G),10.3125 Gbps,1550nm Cooled EML + APD Rx,80km over G.652.D / G.654.E,Duplex LC,https://fiberandsfp.com/replace/arista-sfp-10g-zr
+Arista,SFP-1G-T,FSFP-SFP-1G-T-AR,SFP Copper (1G),10/100/1000 Mbps,Copper RJ45 (Cat5e / Cat6),100m over Cat5e / Cat6,RJ45,https://fiberandsfp.com/replace/arista-sfp-1g-t
+Juniper,EX-SFP-1GE-T,FSFP-SFP-1G-T-JN,SFP Copper (1G),10/100/1000 Mbps,Copper RJ45 (Cat5e / Cat6),100m over Cat5e / Cat6,RJ45,https://fiberandsfp.com/replace/juniper-ex-sfp-1ge-t
+Juniper,SFPP-10G-T (10G Copper RJ45),FSFP-SFPP-10G-T80-JN,SFP+ Copper (10G),1G / 2.5G / 5G / 10G,Copper RJ45 (Cat6a),30m / 80m over Cat6a,RJ45,https://fiberandsfp.com/replace/juniper-sfpp-10g-t
+Dell EMC,407-BBOR (SFP-10G-ER 40km),FSFP-SFPP-10G-ER-DL,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/dell-407-bbor
+Dell EMC,407-BBOQ (1G Copper RJ45 SFP),FSFP-SFP-1G-T-DL,SFP Copper (1G),10/100/1000 Mbps,Copper RJ45 (Cat5e / Cat6),100m over Cat5e / Cat6,RJ45,https://fiberandsfp.com/replace/dell-407-bboq
+Dell EMC,407-BBWY (25G LR 10km SFP28),FSFP-SFP28-25G-LR-DL,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/dell-407-bbwy
+Huawei,SFP-GE-T / 02310WUL (1G Copper RJ45),FSFP-SFP-1G-T-HW,eSFP Copper (1G),10/100/1000 Mbps,Copper RJ45 (Cat5e / Cat6),100m over Cat5e / Cat6,RJ45,https://fiberandsfp.com/replace/huawei-sfp-ge-t
+Huawei,QSFP-40G-SR4 / 02310QFG,FSFP-QSFPP-40G-SR4-HW,QSFP+ (40G),41.25 Gbps (4x10G),850nm VCSEL (MMF),100m OM3 / 150m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/huawei-qsfp-40g-sr4
+Fortinet,FN-TRAN-GC (1G Copper RJ45 SFP),FSFP-SFP-1G-T-FT,SFP Copper (1G),1000 Mbps,Copper RJ45 (Cat5e / Cat6),100m over Cat5e / Cat6,RJ45,https://fiberandsfp.com/replace/fortinet-fn-tran-gc
+Fortinet,FN-TRAN-SFP+ER (10G 40km),FSFP-SFPP-10G-ER-FT,SFP+ (10G),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-sfp-plus-er
+Fortinet,FN-TRAN-SFP28-LR (25G 10km),FSFP-SFP28-25G-LR-FT,SFP28 (25G),25.78125 Gbps,1310nm DFB (SMF OS2),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-sfp28-lr
+Fortinet,FN-TRAN-QSFP28-LR (100G 10km),FSFP-QSFP28-100G-LR4-FT,QSFP28 (100G),103.125 Gbps,1295–1309nm LAN-WDM (SMF),10km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/fortinet-fn-tran-qsfp28-lr
+MikroTik,S+31DLC40D / 10G-ER (40km SMF),FSFP-SFPP-10G-ER-MT,SFP+ (10G Long-Reach),10.3125 Gbps,1550nm EML (SMF OS2),40km over G.652.D / OS2,Duplex LC,https://fiberandsfp.com/replace/mikrotik-s-plus-31dlc40d
+MikroTik,XQ+85MP01D (100G SR4 QSFP28),FSFP-QSFP28-100G-SR4-MT,QSFP28 (100G),103.125 Gbps (4x25G),850nm VCSEL (MMF),70m OM3 / 100m OM4,MPO-12 UPC,https://fiberandsfp.com/replace/mikrotik-xq-plus-85mp01d
