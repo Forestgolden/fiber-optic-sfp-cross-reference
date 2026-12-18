@@ -31,3 +31,13 @@ Fiber & SFP is an independent MSA-compliant manufacturer and is not affiliated w
 - Website: https://fiberandsfp.com
 - Engineering RFQ Desk: `sales@fiberandsfp.com` | WhatsApp: `+86 130 4930 1888`
 - Dataset License: [CC BY 4.0](LICENSE)
+
+
+## Latest Interactive Tools & Reference Guides (v1.1.0)
+
+- **Live HTML Reference Portal**: https://forestgolden.github.io/fiber-optic-sfp-cross-reference/
+- **Open Optical Link Budget & Transceiver Selector Calculator**: https://fiberandsfp.com/calculator
+- [Optical Link Budget & Wavelength Calculator (850/1310/1550nm)](https://fiberandsfp.com/calculator) — Compute fiber attenuation, splice/connector loss, power margin, and matched vendor P/N.
+- [Cisco, Arista, Juniper & Aruba 10G/100G Transceiver Coding Guide](https://fiberandsfp.com/guides/cisco-arista-juniper-10g-100g-sfp-qsfp28-compatibility-coding-guide) — EEPROM A0h/A2h coding, CMIS 5.0, RS-FEC interoperability & CLI troubleshooting.
+- [FTTH ADSS, GYTA, G.652.D & G.657.A1 Cable BOM & Export Guide](https://fiberandsfp.com/guides/ftth-adss-gyta-g652d-g657a1-fiber-cable-bom-export-guide) — Drum sizing, 40HQ loading capacity, ISPM 15 wooden drums, and HS 8544.70 customs guide.
+- [DDM/DOM Optical Transceiver Diagnostics Troubleshooting](https://fiberandsfp.com/guides/ddm-dom-optical-transceiver-diagnostics-troubleshooting-guide) — Tx/Rx optical power thresholds, temperature alarms, and dirty-ferrule diagnosis.
